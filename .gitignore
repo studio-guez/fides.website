@@ -47,3 +47,6 @@ id_ed25519
 
 deploy.md
 manual-docker-pull.md
+
+# Local package-update notes and email drafts (kept out of the public repo)
+/docs/updates/
